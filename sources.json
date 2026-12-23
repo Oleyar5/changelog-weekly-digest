@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "mode": "live",
+  "sources": [
+    {
+      "id": "playwright",
+      "project": "Playwright",
+      "url": "https://github.com/microsoft/playwright/releases"
+    },
+    {
+      "id": "n8n",
+      "project": "n8n",
+      "url": "https://docs.n8n.io/changelog"
+    }
+  ]
+}

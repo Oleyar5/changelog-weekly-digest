@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "mode": "demo",
+  "generated_at": "2026-12-23T02:47:32+00:00",
+  "window": {
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "inclusive": true
+  },
+  "counts": {
+    "accepted": 3,
+    "needs_review": 4
+  },
+  "accepted": [
+    {
+      "id": "notes-metadata",
+      "source_id": "notes",
+      "source_url": "https://docs.example.com/notes/changelog",
+      "release": "2.4.0",
+      "published_on": "2026-12-15",
+      "category": "feature",
+      "summary": "Project metadata is included in workspace exports.",
+      "evidence_quote": "Workspace exports include project metadata.",
+      "date_evidence": "## 2.4.0 — 2026-12-15",
+      "reviewed": true,
+      "project": "Acorn Notes"
+    },
+    {
+      "id": "notes-v1",
+      "source_id": "notes",
+      "source_url": "https://docs.example.com/notes/changelog",
+      "release": "2.4.0",
+      "published_on": "2026-12-15",
+      "category": "breaking",
+      "summary": "Check clients that still call the v1 export endpoint.",
+      "evidence_quote": "The legacy v1 export endpoint has been removed.",
+      "date_evidence": "## 2.4.0 — 2026-12-15",
+      "reviewed": true,
+      "project": "Acorn Notes"
+    },
+    {
+      "id": "cli-exit",
+      "source_id": "cli",
+      "source_url": "https://docs.example.com/cli/changelog",
+      "release": "1.8.1",
+      "published_on": "2026-12-18",
+      "category": "fix",
+      "summary": "Missing configuration now produces exit status 2.",
+      "evidence_quote": "When a configuration file is missing, the command now exits with status 2.",
+      "date_evidence": "## 1.8.1 — 2026-12-18",
+      "reviewed": true,
+      "project": "Acorn CLI"
+    }
+  ],
+  "needs_review": [
+    {
+      "position": 4,
+      "id": "notes-sidebar",
+      "reason": "outside_date_window"
+    },
+    {
+      "position": 5,
+      "id": "notes-saml",
+      "reason": "quote_not_in_source"
+    },
+    {
+      "position": 6,
+      "id": "notes-preview",
+      "reason": "missing_or_invalid_date"
+    },
+    {
+      "position": 7,
+      "id": "notes-review",
+      "reason": "review_required"
+    }
+  ],
+  "source_coverage": [
+    {
+      "source_id": "notes",
+      "url": "https://docs.example.com/notes/changelog",
+      "status": "accepted",
+      "reason": null
+    },
+    {
+      "source_id": "cli",
+      "url": "https://docs.example.com/cli/changelog",
+      "status": "accepted",
+      "reason": null
+    }
+  ],
+  "note": "Literal quote and date-window checks do not prove semantic accuracy; review summaries and date interpretation."
+}

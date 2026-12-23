@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "mode": "demo",
+  "note": "Original fictional projects and release pages. No URL is requested.",
+  "sources": [
+    {
+      "id": "notes",
+      "project": "Acorn Notes",
+      "url": "https://docs.example.com/notes/changelog"
+    },
+    {
+      "id": "cli",
+      "project": "Acorn CLI",
+      "url": "https://docs.example.com/cli/changelog"
+    }
+  ]
+}

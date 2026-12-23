@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "mode": "demo",
+  "note": "Fictional draft candidates; several are deliberately invalid.",
+  "entries": [
+    {
+      "id": "notes-metadata",
+      "source_id": "notes",
+      "source_url": "https://docs.example.com/notes/changelog",
+      "release": "2.4.0",
+      "published_on": "2026-12-15",
+      "category": "feature",
+      "summary": "Project metadata is included in workspace exports.",
+      "evidence_quote": "Workspace exports include project metadata.",
+      "date_evidence": "## 2.4.0 — 2026-12-15",
+      "reviewed": true
+    },
+    {
+      "id": "notes-v1",
+      "source_id": "notes",
+      "source_url": "https://docs.example.com/notes/changelog",
+      "release": "2.4.0",
+      "published_on": "2026-12-15",
+      "category": "breaking",
+      "summary": "Check clients that still call the v1 export endpoint.",
+      "evidence_quote": "The legacy v1 export endpoint has been removed.",
+      "date_evidence": "## 2.4.0 — 2026-12-15",
+      "reviewed": true
+    },
+    {
+      "id": "cli-exit",
+      "source_id": "cli",
+      "source_url": "https://docs.example.com/cli/changelog",
+      "release": "1.8.1",
+      "published_on": "2026-12-18",
+      "category": "fix",
+      "summary": "Missing configuration now produces exit status 2.",
+      "evidence_quote": "When a configuration file is missing, the command now exits with status 2.",
+      "date_evidence": "## 1.8.1 — 2026-12-18",
+      "reviewed": true
+    },
+    {
+      "id": "notes-sidebar",
+      "source_id": "notes",
+      "source_url": "https://docs.example.com/notes/changelog",
+      "release": "2.3.0",
+      "published_on": "2026-12-07",
+      "category": "feature",
+      "summary": "A compact sidebar was added.",
+      "evidence_quote": "A compact sidebar is available.",
+      "date_evidence": "## 2.3.0 — 2026-12-07",
+      "reviewed": true
+    },
+    {
+      "id": "notes-saml",
+      "source_id": "notes",
+      "source_url": "https://docs.example.com/notes/changelog",
+      "release": "2.4.0",
+      "published_on": "2026-12-15",
+      "category": "feature",
+      "summary": "SAML was added.",
+      "evidence_quote": "SAML sign-in is now available.",
+      "date_evidence": "## 2.4.0 — 2026-12-15",
+      "reviewed": true
+    },
+    {
+      "id": "notes-preview",
+      "source_id": "notes",
+      "source_url": "https://docs.example.com/notes/changelog",
+      "release": "preview",
+      "published_on": null,
+      "category": "feature",
+      "summary": "A preview is listed.",
+      "evidence_quote": "The preview has no published release date.",
+      "date_evidence": "## Next preview",
+      "reviewed": true
+    },
+    {
+      "id": "notes-review",
+      "source_id": "notes",
+      "source_url": "https://docs.example.com/notes/changelog",
+      "release": "2.4.0",
+      "published_on": "2026-12-15",
+      "category": "feature",
+      "summary": "An unreviewed draft about exports.",
+      "evidence_quote": "Workspace exports include project metadata.",
+      "date_evidence": "## 2.4.0 — 2026-12-15",
+      "reviewed": false
+    }
+  ]
+}

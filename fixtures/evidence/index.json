@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "mode": "demo",
+  "note": "Synthetic evidence written for this tutorial, not captured service results.",
+  "pages": [
+    {
+      "source_id": "notes",
+      "url": "https://docs.example.com/notes/changelog",
+      "file": "notes.md",
+      "captured_at": "2026-12-21T09:00:00Z",
+      "status": "accepted",
+      "truncated": false
+    },
+    {
+      "source_id": "cli",
+      "url": "https://docs.example.com/cli/changelog",
+      "file": "cli.md",
+      "captured_at": "2026-12-21T09:00:00Z",
+      "status": "accepted",
+      "truncated": false
+    }
+  ]
+}
